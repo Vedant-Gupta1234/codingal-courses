@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>appointment to the Doctor:</h1>
+    <p>Fill the entire form to appoint a doctor and consult with him.</p><hr>
+    <form>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <label>Enter your Name:</label><br>
+        <input type="text" placeholder="Enter your full name....."><br>
+        <label>Enter your Patient ID:</label><br>
+        <input type="password" placeholder="Enter your Password....."><br>
+        <label>Enter your Date of Birth:</label><br>
+        <input type="date" placeholder="DD--MM--YYYY"><br>
+    </fieldset>
+    <fieldset>
+        <legend>Your visit</legend>
+        <label>Select your doctor:</label><br>
+        <select>
+            <option value="">Select a Doctor</option>
+            <option value="Dr. Sam"> Dr. Sam</option>
+            <option value="Dr. Tim"> Dr. Tim</option>
+            <option value="Dr. Riddle"> Dr. Riddle</option>
+        </select><br>
+        <label>Select your Problem:</label><br>
+        <input type="radio">Fever<br>
+        <input type="radio">Cold<br>
+        <input type="radio">Sore throat<br>
+        <input type="radio">None of the above<br>
+        <label>Any notes important for your consultation:</label><br>
+        <textarea placeholder="Write about any other disease or problem for your consultation with the doctor."></textarea><br>
+    </fieldset>
+    <fieldset>
+        <legend>Preffered Visit Days:</legend>
+        <input type="Checkbox">Tommorow (Morning)<br>
+        <input type="checkbox">Tommorow (Evening)<br>
+        <input type="checkbox">Day after Tommorow (Morning)<br>
+        <input type="checkbox">Day after Tommorow (Evening)<br>
+    </fieldset>
+    </form>
+    <input type="submit" value="Submit for Appointment"><br>
+</body>
+</html>
+
+<!-- Forms:
+     It is special section on the webpage that collects information from people visiting the webpage. It is created using the 
+     form tag and we write between the opening and closing form tags.
+     
+     Input Element:
+     An input element is the most useful element in a form. It creates a field where a user can type something or make a choice.
+     Depending upon what the you want from the user, you can change the value of the type attribute of the input tag. You can 
+     pick from the following options: 
+
+         Text: It is the default value of the attribute. It let's the user type anything.
+         Password: It is used for typing passwords that hides what you type.
+         Date: It helps you pick a date from the calender. 
+         Radio: It is used for choosing only one specific option.
+         Checkbox: It is used for selecting one or more options.
+         Submit: It creates a button to submit the form.
+         
+     Label Tag:
+     It adds a visible name or description next to a form field so the user knows what to exactly write in the input tag. It is 
+     created using the label tag.
+
+     Button Tag:
+     It creates a clickable button on the page. It is created using button tag.
+
+     FieldSet:
+     It is created using fieldset tag to group related form fields together inside a visible box on the page.
+
+     Legend Tag:
+     It is created using the legend tag. It writes the heading at the top of the box.
+
+     Select Tag:
+     It is created using the select tag. It let's the user have a drop-down list. A compact menu collapses when closed and opens
+     when clicked to show the choices when clicked. Inside the select tag, we use an option tag to select options from it.
+     The option tag has a attribute known as value which will be the name of the option.
+
+     TextArea Tag:
+     It is created using the textarea tag. It creates a large resizable text-box where the user can type multiple lines of text.
+    -->
+
+
+<!-- A doctor's appointment form with grouped sections, a drop-down to choose a doctor, date of birth, visit reason, notes,
+     preferred visit day, and a Book My Appointment button. 
+     -->
