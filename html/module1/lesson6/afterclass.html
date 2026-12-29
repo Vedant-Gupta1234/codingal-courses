@@ -4,49 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Book Donation Form</title>
 </head>
 
 <body>
-    <h1>Book Donation Form</h1>
-    <form>
-        <fieldset>
-            <legend>Donor Details</legend>
-            <label>Your Name</label><br>
-            <input type="text"><br>
-            <label>Donor ID</label><br>
-            <input type="password"><br>
-            <label>Donation Date</label><br>
-            <input type="date"><br>
-        </fieldset>
+    <header>
+        <h1>Book Donation Form</h1>
+    </header>
+    <main>
+        <form>
+            <fieldset>
+                <legend>Donor Details:</legend>
+                <label>Enter Your Name:</label><br>
+                <input type="text">Enter name<br>
+                <label>Enter Donor ID:</label><br>
+                <input type="password">Enter Secret Password<br>
+                <label>Enter Date of Donation:</label><br>
+                <input type="date"><br>
+            </fieldset>
+            <fieldset>
+                <legend>Book Details:</legend>
+                <label>Book Category:</label><br>
+                <select>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                    <option value="Education">Education</option>
+                    <option value="G.K.">General Knowledge</option>
+                    <option value="Biography">Biography</option>
+                </select><br>
+                <label>Book Condition:</label><br>
+                <input type="radio"> Just Bought<br>
+                <input type="radio"> Like New<br>
+                <input type="radio"> Good<br>
+                <input type="radio"> Used<br>
+                <input type="radio"> Second Handed<br>
+                <label>Book Title or any Notes:</label><br>
+                <textarea ></textarea><br>
+            </fieldset>
 
-        <fieldset>
-            <legend>Book Details</legend>
-            <label>Book Category</label><br>
-            <select>
-                <option>Fiction</option>
-                <option>Science</option>
-                <option>History</option>
-                <option>Education</option>
-            </select><br>
+            <fieldset>
+                <legend>Drop-Off Day</legend>
+                <input type="checkbox"> Monday<br>
+                <input type="checkbox"> Wednesday<br>
+                <input type="checkbox"> Friday<br>
+            </fieldset>
 
-            <label>Book Condition</label><br>
-            <input type="radio" name="condition"> Like New<br>
-            <input type="radio" name="condition"> Good<br>
-            <input type="radio" name="condition"> Used<br>
-
-            <label>Book Title or Notes</label><br>
-            <textarea rows="3" cols="35"></textarea><br>
-        </fieldset>
-
-        <fieldset>
-            <legend>Drop-Off Day</legend>
-            <input type="checkbox"> Monday<br>
-            <input type="checkbox"> Wednesday<br>
-            <input type="checkbox"> Friday<br>
-        </fieldset>
-
-        <input type="submit" value="Donate My Book">
-    </form>
+            <input type="submit" value="Donate My Book">
+        </form>
+    </main>
 </body>
 </html>
