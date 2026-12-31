@@ -1,0 +1,31 @@
+body {
+    background-color: black;
+    background-image: linear-gradient(to bottom, black, navy);
+}
+
+#divno1 {
+    background-color:darkblue;
+    color: lightblue;
+}
+
+#divno2 {
+    background-color: darkblue;
+    color: gold;
+}
+
+#divno3 {
+    width: 100px;
+    height: 100px;
+    animation: twinkle 2s infinite alternate;
+    border-radius: 50%;
+}
+
+@keyframes twinkle {
+    from {background-color: yellow;}
+    to {background-color: white;}
+}
+
+#divno4 {
+    background-color: darkblue;
+    color: aqua;
+}
